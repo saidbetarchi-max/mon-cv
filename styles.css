@@ -327,80 +327,6 @@ a:focus-visible {
   letter-spacing: 0.15em;
 }
 
-.spotlight-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.spotlight-card {
-  display: flex;
-  min-height: 258px;
-  padding: 24px 22px 20px;
-  flex-direction: column;
-  border: 1px solid var(--line);
-  background: var(--white);
-  transition: transform 160ms ease, border-color 160ms ease;
-}
-
-.spotlight-card:hover {
-  transform: translateY(-3px);
-  border-color: #b8c7b8;
-}
-
-.spotlight-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 9px;
-  color: var(--green);
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-
-.spotlight-meta span:first-child {
-  display: grid;
-  width: 25px;
-  height: 25px;
-  flex: 0 0 auto;
-  place-items: center;
-  border-radius: 50%;
-  background: #e9eee4;
-}
-
-.spotlight-card h3 {
-  margin: 29px 0 0;
-  font-family: var(--display);
-  font-size: 20px;
-  font-weight: 600;
-  letter-spacing: -0.05em;
-  line-height: 1.25;
-}
-
-.spotlight-card p {
-  margin: 11px 0 0;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.8;
-}
-
-.spotlight-tags {
-  display: flex;
-  margin-top: auto;
-  padding-top: 17px;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.spotlight-tags span {
-  padding: 3px 7px;
-  border: 1px solid #dce1d8;
-  border-radius: 2px;
-  color: #526653;
-  font-size: 8px;
-}
-
 .section {
   width: min(1160px, calc(100% - 80px));
   margin: 0 auto;
@@ -834,14 +760,6 @@ a:focus-visible {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .spotlight-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .spotlight-card:last-child {
-    grid-column: 1 / -1;
-  }
-
   .contact-section {
     padding-right: 24px;
     padding-left: 24px;
@@ -945,14 +863,6 @@ a:focus-visible {
 
   .section-heading h2 {
     font-size: 46px;
-  }
-
-  .spotlight-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .spotlight-card:last-child {
-    grid-column: auto;
   }
 
   .section-intro {
