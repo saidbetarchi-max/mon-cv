@@ -242,19 +242,14 @@ a:focus-visible {
   content: "";
 }
 
-.monogram {
+.portrait {
   position: absolute;
-  top: 9px;
-  right: 28px;
-  color: rgb(255 255 255 / 7%);
-  font-family: var(--display);
-  font-size: 80px;
-  font-weight: 700;
-  letter-spacing: -0.1em;
-}
-
-.monogram span {
-  color: rgb(199 223 131 / 70%);
+  top: 25px;
+  right: 25px;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: contain;
 }
 
 .card-label,
@@ -272,6 +267,7 @@ a:focus-visible {
 
 .card-headline {
   position: relative;
+  max-width: calc(100% - 78px);
   margin: 0;
   font-family: var(--display);
   font-size: 28px;
